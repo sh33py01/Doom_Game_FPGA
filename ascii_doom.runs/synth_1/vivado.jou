@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Wed Nov 19 03:55:54 2025
+# Process ID         : 22612
+# Current directory  : C:/Users/ertat/AppData/Roaming/Xilinx/Vivado/ascii_doom/ascii_doom.runs/synth_1
+# Command line       : vivado.exe -log doom_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source doom_top.tcl
+# Log file           : C:/Users/ertat/AppData/Roaming/Xilinx/Vivado/ascii_doom/ascii_doom.runs/synth_1/doom_top.vds
+# Journal file       : C:/Users/ertat/AppData/Roaming/Xilinx/Vivado/ascii_doom/ascii_doom.runs/synth_1\vivado.jou
+# Running On         : DESKTOP-2EMN8LJ
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz
+# CPU Frequency      : 2592 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 16930 MB
+# Swap memory        : 11853 MB
+# Total Virtual      : 28783 MB
+# Available Virtual  : 2259 MB
+#-----------------------------------------------------------
+source doom_top.tcl -notrace
